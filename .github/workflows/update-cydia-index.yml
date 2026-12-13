@@ -1,0 +1,68 @@
+
+name: Update Cydia package indexes
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "debs/*.deb"
+      - "debs/**/*.deb"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cydia-index-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Require a token that triggers Pages publishing
+        env:
+          PAGES_PUBLISH_TOKEN: ${{ secrets.PAGES_PUBLISH_TOKEN }}
+        run: |
+          if [ -z "$PAGES_PUBLISH_TOKEN" ]; then
+            echo "Add a repository secret named PAGES_PUBLISH_TOKEN with Contents: read/write access." >&2
+            exit 1
+          fi
+
+      - name: Check out the Pages branch
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          token: ${{ secrets.PAGES_PUBLISH_TOKEN }}
+          fetch-depth: 0
+
+      - name: Generate indexes and publish them to the branch root
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/generate_cydia_index.py
+            git add -- Packages Packages.gz Packages.bz2 Release
+
+            if git diff --cached --quiet; then
+              echo "Package indexes are already current."
+              exit 0
+            fi
+
+            git commit -m "Update Cydia package indexes"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced with another update; retrying from current main."
+            sleep "$attempt"
+          done
+
+          echo "Could not publish indexes after three attempts." >&2
+          exit 1
