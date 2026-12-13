@@ -6,3 +6,18 @@ Codename: stable
 Architectures: iphoneos-arm
 Components: main
 Description: Legacy iOS jailbreak tweaks and utilities
+
+MD5Sum:
+ 9c3e67a7d9bd5fd15db7267421802aa1              598 Packages
+ 23d3cfdd071d81778546b6742ea5cce7              422 Packages.gz
+ bb411d92c53e71cbc5851e18fbde26b0              465 Packages.bz2
+
+SHA1:
+ b43057b180fa4f63e60c4a6e0a2d35a28c7c74b6              598 Packages
+ 0d6660d64d7f385b83aa11e13337c9ad841c23cf              422 Packages.gz
+ 33468ac57288a7bf5c13ed89946fce4b96dec7e0              465 Packages.bz2
+
+SHA256:
+ d8e1337c86258e561031a149e05aa252bf9d86167026cc2910fd89365ad96a64              598 Packages
+ b42eb29b4ba92fb3c4afc64d7c2378b73bd2fabc42dcaf46408daf13a8a53bfa              422 Packages.gz
+ a632f52996b58473fac9fb28734f598411f1dc183bdad086999a5c67a2667450              465 Packages.bz2
