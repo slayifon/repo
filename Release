@@ -1,0 +1,8 @@
+Origin: Slayifon's Repo
+Label: Slayifon's Repo
+Suite: stable
+Version: 1.0
+Codename: stable
+Architectures: iphoneos-arm
+Components: main
+Description: Legacy iOS jailbreak tweaks and utilities
