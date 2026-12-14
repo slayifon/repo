@@ -109,3 +109,19 @@ Size: 8220
 MD5sum: 308b12b0ed52160fa42a015b60753d6e
 SHA1: c116755a1f86af84075ccb0df47e51f23c25d21d
 SHA256: 54d90f4f38cf60c0df0b232bd6350f5bba75eb75f2f3e8aba103f604385169a2
+
+Package: com.simulatedsignal.classic
+Name: Simulated Signal Classic
+Description: iOS 6 development prototype for cosmetic native status bar signal bars.
+Maintainer: Slayifon
+Author: Slayifon
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.0.0), firmware (>= 6.1), firmware (<< 6.2)
+Architecture: iphoneos-arm
+Version: 0.1.7
+Installed-Size: 92
+Filename: debs/SimulatedSignal-0.1.7-iPad2-iOS6.deb
+Size: 9908
+MD5sum: 4a89ca316bd0e6f55c4b1d8237f40489
+SHA1: b335a675b7c60cd08376d162e9b99ebd12084868
+SHA256: a1cd187d9a2259ae16bcc0bce1b168c65dea14195e8aa2a6cef4bdacf99233e4
