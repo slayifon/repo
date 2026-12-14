@@ -8,16 +8,16 @@ Components: main
 Description: Legacy iOS jailbreak tweaks and utilities
 
 MD5Sum:
- 34250711733e4411a15304a1c4113875             4793 Packages
- 979973ca4173069d716de16840a84b76             1171 Packages.gz
- 3e2505329c6583d45ada3b5abdef4d32             1322 Packages.bz2
+ bd677607346a5854e218604aae8d049a             5393 Packages
+ da45a54605bf45812e8d73976339070b             1272 Packages.gz
+ c01bd54d40f811d0beeff277d3f868bb             1483 Packages.bz2
 
 SHA1:
- d1da9acb76eaad2d1bbafb9d587386a590172393             4793 Packages
- 45164b3f3bc1c5c8bc7e11c4aa796f9c69370bc4             1171 Packages.gz
- 55be6320b595da50e80e30f17f908314de83ada8             1322 Packages.bz2
+ 3c9b8bc97f44bf43e264185f9b41d4f1f429ce72             5393 Packages
+ 7c1422f247fb3fc7ba2fc1c295009e6c38e94344             1272 Packages.gz
+ 0b03e1718a72b8fef22156670152a48c78b9386f             1483 Packages.bz2
 
 SHA256:
- 58614affa659cd709aed716b68614e15d78870cb68aeb5356d0ca2fa2467f974             4793 Packages
- 25250044ddf85d032273ca1193f68a155b82481709355f78654a201eae9089be             1171 Packages.gz
- 71b8127676356f315068acd530c2c91a2bd5714945a35b1eac88b48c7e6e431f             1322 Packages.bz2
+ 9a6bcb18849a7ca10cd69c765438f07738d689d7b9de8ed7c285cfe254d40b0c             5393 Packages
+ a7b79d3c35a6475273a47948cf021343527201b7107d3b83f7c096f2b14ed26b             1272 Packages.gz
+ 645fd8069f3ba0591397c2f691e359e8561463ce671949feb527b1df2f76fbce             1483 Packages.bz2
